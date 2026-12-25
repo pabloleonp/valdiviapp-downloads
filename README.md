@@ -1,4 +1,4 @@
-# ValdiviApp — Descargas Oficiales (APK)
+# ValdiviApp - Descargas Oficiales (APK)
 
 Repositorio de distribución oficial de instaladores Android (`.apk`) para **ValdiviApp** (Valdivia, Chile).
 
